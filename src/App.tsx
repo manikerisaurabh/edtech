@@ -1,16 +1,22 @@
-import Header from './components/Header';
-import './App.css';
-import HeroSection from './components/HeroSection';
-import StatsSection from './components/StatsSection';
+import CtaSection from './components/CtaSection'
+import FeaturesSection from './components/FeaturesSection'
+import Footer from './components/Footer'
+import HeroSection from './components/HeroSection'
+import StatsSection from './components/StatsSection'
+import TestimonialsSection from './components/TestimonialsSection'
+
 
 function App() {
   return (
     <div className="min-h-screen bg-white">
-      <Header />
       <HeroSection />
       <StatsSection />
+      <FeaturesSection />
+      <TestimonialsSection />
+      <CtaSection />
+      <Footer />
     </div>
-  );
+  )
 }
 
-export default App;
+export default App

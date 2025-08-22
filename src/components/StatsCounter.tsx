@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from 'react';
+// StatsCounter.tsx (enhanced)
+import React, { useState, useEffect } from "react";
 
 interface StatsCounterProps {
     number: number;
@@ -46,10 +47,11 @@ const StatsCounter: React.FC<StatsCounterProps> = ({
 
     return (
         <div className="text-center transform hover:scale-105 transition-transform duration-200">
-            <div className="text-4xl md:text-5xl font-bold text-white mb-2">
-                {count}{suffix}
+            <div className="text-4xl md:text-5xl font-bold text-red-600 mb-2">
+                {count}
+                {suffix}
             </div>
-            <div className="text-gray-300 text-sm md:text-base">{label}</div>
+            <div className="text-gray-700 text-sm md:text-base font-medium">{label}</div>
         </div>
     );
 };
